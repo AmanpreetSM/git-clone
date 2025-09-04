@@ -1,1 +1,1 @@
-console.log("This was cloned from Github");
+console.log("Version 1");
